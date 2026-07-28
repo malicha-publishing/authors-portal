@@ -1,0 +1,60 @@
+{
+  "compilerOptions": {
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": ["./src/*"],
+      "@/app/*": ["./src/app/*"],
+      "@/components/*": ["./src/components/*"],
+      "@/components/ui/*": ["./src/components/ui/*"],
+      "@/components/forms/*": ["./src/components/forms/*"],
+      "@/components/layout/*": ["./src/components/layout/*"],
+      "@/components/data-display/*": ["./src/components/data-display/*"],
+      "@/components/feedback/*": ["./src/components/feedback/*"],
+      "@/components/navigation/*": ["./src/components/navigation/*"],
+      "@/components/feature/*": ["./src/components/feature/*"],
+      "@/lib/*": ["./src/lib/*"],
+      "@/lib/auth/*": ["./src/lib/auth/*"],
+      "@/lib/db/*": ["./src/lib/db/*"],
+      "@/lib/storage/*": ["./src/lib/storage/*"],
+      "@/lib/realtime/*": ["./src/lib/realtime/*"],
+      "@/lib/payments/*": ["./src/lib/payments/*"],
+      "@/lib/utils/*": ["./src/lib/utils/*"],
+      "@/lib/validations/*": ["./src/lib/validations/*"],
+      "@/hooks/*": ["./src/hooks/*"],
+      "@/hooks/auth/*": ["./src/hooks/auth/*"],
+      "@/hooks/data/*": ["./src/hooks/data/*"],
+      "@/hooks/ui/*": ["./src/hooks/ui/*"],
+      "@/types/*": ["./src/types/*"],
+      "@/types/database/*": ["./src/types/database/*"],
+      "@/types/api/*": ["./src/types/api/*"],
+      "@/types/ui/*": ["./src/types/ui/*"],
+      "@/styles/*": ["./src/styles/*"],
+      "@/styles/themes/*": ["./src/styles/themes/*"],
+      "@/hooks/*": ["./src/hooks/*"]
+    },
+    "baseUrl": ".",
+    "target": "ES2017",
+    "forceConsistentCasingInFileNames": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "noPropertyAccessFromIndexSignature": true
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "exclude": ["node_modules", "tests"]
+}

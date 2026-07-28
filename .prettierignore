@@ -1,0 +1,35 @@
+# Dependencies
+node_modules
+
+# Build outputs
+.next
+out
+build
+dist
+
+# Testing
+coverage
+
+# IDE
+.idea
+.vscode
+
+# Misc
+.DS_Store
+*.log
+.env
+.env.local
+.env.*.local
+
+# Vercel
+.vercel
+
+# Turbo
+.turbo
+
+# Supabase
+.supabase
+
+# Generated files
+*.tsbuildinfo
+next-env.d.ts
